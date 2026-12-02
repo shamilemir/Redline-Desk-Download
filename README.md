@@ -1,0 +1,1 @@
+.exe and .dmg files uploaded as Github releases
